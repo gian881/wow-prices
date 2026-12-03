@@ -1,0 +1,18 @@
+words = [
+    "hovertemplate",
+    "yaxis",
+    "gridcolor",
+    "tickfont",
+    "xaxis",
+    "tickformat",
+    "hovermode",
+    "hoverlabel",
+    "colorscale",
+    "texttemplate",
+    "textfont",
+    "xgap",
+    "ygap",
+    "showgrid",
+    "autorange",
+    "heatmap"
+]
